@@ -23,8 +23,9 @@ The project demonstrates basic enterprise network configuration, dynamic routing
 
 ## Network Topology
 Each router is named after a district to make router identification easier.
+<img width="1532" height="622" alt="Network Topology" src="https://github.com/user-attachments/assets/073c0622-9611-4fcb-bd88-5053eef6e2f6" />
 
-Add your network topology screenshot here.
+
 
 ## Verification Commands
 
